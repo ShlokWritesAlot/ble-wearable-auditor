@@ -1,0 +1,6 @@
+bleak
+websockets
+pandas
+geopy
+cryptography
+soundcard
